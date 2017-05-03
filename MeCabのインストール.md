@@ -12,3 +12,10 @@ sudo apt-get install mecab mecab-ipadic-utf8 libmecab-dev
 ```
 export MECAB_PATH="/usr/lib/libmecab.so.2"
 ```
+
+# 正常にインストールできたかどうかの確認
+ターミナルで以下を打つ
+```
+mecab
+```
+その後入力待ちになるので「すもももももももものうち」とうって見て文字化けもなく形態素解析の結果が出ればOK
