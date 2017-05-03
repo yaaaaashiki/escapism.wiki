@@ -17,7 +17,7 @@
 [pyenvを使ってMacにPythonの環境を構築する](http://qiita.com/1000ch/items/93841f76ea52551b6a97)
 
 # pip3のインストール
-以下のページの下の方を参考にpip3をインストール
+以下のページの下の方を参考にpip3をインストール  
 [Mac環境へのPython3系インストール](http://qiita.com/spyc/items/73d1295f8b3dde3b49ca)
 
 # 必要なパッケージのインストール
