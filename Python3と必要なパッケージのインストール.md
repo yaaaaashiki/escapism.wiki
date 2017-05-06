@@ -11,7 +11,6 @@
     - Pandas
     - nltk
     - MeCab-python3
-- ストップワードのダウンロード(分類器を作成する場合)
 
 # Python3のインストール
 以下のページを参考にpython3をインストール  
@@ -25,21 +24,4 @@
 以下のコマンドを実行
 ```
 pip3 install numpy scipy scikit-learn pandas nltk mecab-python3
-```
-
-# ストップワードのダウンロード(分類器を作成する場合)
-以下のコマンドでpython3の対話シェルを起動
-```
-python3
-```
-
-以下のコマンドでストップワードをダウンロード
-```
-import nltk
-nltk.download('stopwords')
-```
-
-以下のコマンドで対話シェルから出る
-```
-quit()
 ```
