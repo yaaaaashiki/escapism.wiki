@@ -23,5 +23,8 @@
 # 必要なパッケージのインストール
 以下のコマンドを実行
 ```
-pip3 install numpy scipy scikit-learn pandas nltk mecab-python3
+pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 PyPDF2 setuptools
+
+
+
 ```
