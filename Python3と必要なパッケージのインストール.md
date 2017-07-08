@@ -32,6 +32,7 @@ pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 PyPDF2 setuptool
 
 # pdfminer3kのインストール
 以下のコマンドを実行
+(CJK対応のため、必ずpipではなく以下のコマンドで実行してください)
 ```
 cd vendor/pdfminer3k-master
 python3 build_cmap.py
