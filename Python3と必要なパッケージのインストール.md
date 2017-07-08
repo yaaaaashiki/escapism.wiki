@@ -36,4 +36,4 @@ pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 PyPDF2 setuptool
 ```
 cd vendor/pdfminer3k-master
 python3 build_cmap.py
-python setup.py install
+python3 setup.py install
