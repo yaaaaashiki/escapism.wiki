@@ -21,10 +21,12 @@ mecab
 その後入力待ちになるので「すもももももももものうち」と打ってみて文字化けもなく形態素解析の結果が出ればOK
 
 # mecab-ipadic-neologdのインストール
->>>
-### 動作に必要なもの
+[https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md](https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md)から引用
 
-インストール時に mecab-ipadic をベースにビルド処理をするために必要な環境やライブラリがあります。
+
+> ### 動作に必要なもの
+
+> インストール時に mecab-ipadic をベースにビルド処理をするために必要な環境やライブラリがあります。
 
 apt、yum や homebrew でインストールするか、自前でコンパイルしてインストールして下さい。
 
