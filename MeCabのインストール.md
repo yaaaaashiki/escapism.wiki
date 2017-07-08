@@ -20,8 +20,9 @@ mecab
 ```
 その後入力待ちになるので「すもももももももものうち」と打ってみて文字化けもなく形態素解析の結果が出ればOK
 
-# neologdのインストール
+# mecab-ipadic-neologdのインストール
 ターミナルで以下を打つ
 ```
+cd vendor/mecab-ipadic-neologd
 ./bin/install-mecab-ipadic-neologd --newest --prefix /usr/local/lib/mecab/dic/mecab-ipadic-neologd
 ```
