@@ -18,10 +18,3 @@ jdkがインストール済み
 ```bash
 ^C  (←Ctrl + C)
 ```
-
-# データを保存するための初期化
-Elasticsearch起動中に以下ののコマンドで初期化
-(配置した直後のみ実行)
-```bash
-./bin/initializeElasticsearch.sh
-```
