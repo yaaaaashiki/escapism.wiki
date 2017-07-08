@@ -21,75 +21,75 @@ mecab
 その後入力待ちになるので「すもももももももものうち」と打ってみて文字化けもなく形態素解析の結果が出ればOK
 
 # mecab-ipadic-neologdのインストール
-[https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md](https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md)から引用
+[https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md](https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md)から一部を引用
 
 
 > ### 動作に必要なもの
-
+> 
 > インストール時に mecab-ipadic をベースにビルド処理をするために必要な環境やライブラリがあります。
-
-apt、yum や homebrew でインストールするか、自前でコンパイルしてインストールして下さい。
-
-- C++ コンパイラ
-    - GCC-4.4.7 と Apple LLVM version 6.0 で動作を確認しています
-- iconv (libiconv)
-    - 辞書のコード変換に使います
-- mecab
-    - MeCab 本体です
-    - bin/mecab と bin/mecab-config を使います
-- mecab-ipadic
-    - MeCab 用の辞書のひとつです
-        - インストール時のテストに使います
-        - ソースコードからインストールするときは以下の手順で文字コードを UTF-8 インストールして下さい
-
-    ./configure --with-charset=utf8; make; sudo make install
-
-- xz
-    - mecab-ipadic-NEologd のシードの解凍に unxz を使います
-
-他にも足りないものがあったら適時インストールして下さい。
-
-#### 例: 動作に必要なライブラリのインストール
-- CentOS の場合
-
-    $ sudo rpm -ivh http://packages.groonga.org/centos/groonga-release-1.1.0-1.noarch.rpm
-
-    $ sudo yum install mecab mecab-devel mecab-ipadic git make curl xz
-
-- Fedora の場合
-
-    $ sudo yum install mecab mecab-devel mecab-ipadic git make curl xz
-
-- Ubuntu の場合
-
-    $ sudo aptitude install mecab libmecab-dev mecab-ipadic-utf8 git make curl xz-utils file
-
-- macOS の場合
-
-    $ brew install mecab mecab-ipadic git curl xz
-
-- Windows 10 バージョン 1607 以降の場合
-
-    BoW(Bash on Ubuntu on Windows)をインストールすれば、BoW 環境内に MeCab と mecab-ipadic-NEologd をインストールできます。
-
-    - Bash on Ubuntu on Windows (beta) をインストールする
-        - 公式ドキュメント:[Bash on Ubuntu on Windows : Microsoft - Developer Network](https://msdn.microsoft.com/ja-jp/commandline/wsl/install_guide)
-
-    BoW 環境で以下を実行します。
-
-    $ sudo aptitude update
-
-    $ sudo aptitude upgrade
-
-    $ sudo aptitude install make automake autoconf autotools-dev m4 mecab libmecab-dev mecab-ipadic-utf8 git make curl xz-utils file
-
-    $ sudo sed -i -e 's%/lib/mecab/dic%/share/mecab/dic%' /usr/bin/mecab-config
-
-    この後は Linux や macOS と同じです。
-
-### mecab-ipadic-NEologd をインストールする準備
-
-辞書の元になるデータの配布と更新は GitHub 経由で行います。
+> 
+> apt、yum や homebrew でインストールするか、自前でコンパイルしてインストールして下さい。
+> 
+> - C++ コンパイラ
+>     - GCC-4.4.7 と Apple LLVM version 6.0 で動作を確認しています
+> - iconv (libiconv)
+>     - 辞書のコード変換に使います
+> - mecab
+>     - MeCab 本体です
+>     - bin/mecab と bin/mecab-config を使います
+> - mecab-ipadic
+>     - MeCab 用の辞書のひとつです
+>         - インストール時のテストに使います
+>         - ソースコードからインストールするときは以下の手順で文字コードを UTF-8 インストールして下さい
+> 
+>     ./configure --with-charset=utf8; make; sudo make install
+> 
+> - xz
+>     - mecab-ipadic-NEologd のシードの解凍に unxz を使います
+> 
+> 他にも足りないものがあったら適時インストールして下さい。
+> 
+> #### 例: 動作に必要なライブラリのインストール
+> - CentOS の場合
+> 
+>     $ sudo rpm -ivh http://packages.groonga.org/centos/groonga-release-1.1.0-1.noarch.rpm
+> 
+>     $ sudo yum install mecab mecab-devel mecab-ipadic git make curl xz
+> 
+> - Fedora の場合
+> 
+>     $ sudo yum install mecab mecab-devel mecab-ipadic git make curl xz
+> 
+> - Ubuntu の場合
+> 
+>     $ sudo aptitude install mecab libmecab-dev mecab-ipadic-utf8 git make curl xz-utils file
+> 
+> - macOS の場合
+> 
+>     $ brew install mecab mecab-ipadic git curl xz
+> 
+> - Windows 10 バージョン 1607 以降の場合
+> 
+>     BoW(Bash on Ubuntu on Windows)をインストールすれば、BoW 環境内に MeCab と mecab-ipadic-NEologd をインストールできます。
+> 
+>     - Bash on Ubuntu on Windows (beta) をインストールする
+>         - 公式ドキュメント:[Bash on Ubuntu on Windows : Microsoft - Developer Network](https://msdn.microsoft.com/ja-jp/commandline/wsl/install_guide)
+> 
+>     BoW 環境で以下を実行します。
+> 
+>     $ sudo aptitude update
+> 
+>     $ sudo aptitude upgrade
+> 
+>     $ sudo aptitude install make automake autoconf autotools-dev m4 mecab libmecab-dev mecab-ipadic-utf8 git make curl xz-utils file
+> 
+>     $ sudo sed -i -e 's%/lib/mecab/dic%/share/mecab/dic%' /usr/bin/mecab-config
+> 
+>     この後は Linux や macOS と同じです。
+> 
+> ### mecab-ipadic-NEologd をインストールする準備
+> 
+> 辞書の元になるデータの配布と更新は GitHub 経由で行います。
 
 初回は以下のコマンドでgit cloneしてください。
 
