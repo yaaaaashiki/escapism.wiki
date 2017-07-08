@@ -11,6 +11,8 @@
     - Pandas
     - nltk
     - MeCab-python3
+    - PyPDF2
+    - setuptools
 
 # Python3のインストール
 以下のページを参考にpython3をインストール  
