@@ -13,6 +13,8 @@
     - MeCab-python3
     - PyPDF2
     - setuptools
+- pdfminer3kのインストール
+
 
 # Python3のインストール
 以下のページを参考にpython3をインストール  
@@ -26,7 +28,11 @@
 以下のコマンドを実行
 ```
 pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 PyPDF2 setuptools
-
-
-
 ```
+
+# pdfminer3kのインストール
+以下のコマンドを実行
+```
+cd vendor/pdfminer3k-master
+python3 build_cmap.py
+python setup.py install
