@@ -20,7 +20,7 @@
 以下のページを参考にpython3をインストール  
 [pyenvを使ってMacにPythonの環境を構築する](http://qiita.com/1000ch/items/93841f76ea52551b6a97)
 
-(頑張る人向け：virtualenvを使うと同じPythonのバージョンで違う設定の環境を作成できて便利)
+(頑張る人向け：virtualenvも使うと同じPythonのバージョンで違う設定の環境を作成できて便利)
 
 # pip3のインストール
 以下のページの下の方を参考にpip3をインストール  
