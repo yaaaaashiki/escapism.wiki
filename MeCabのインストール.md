@@ -23,5 +23,5 @@ mecab
 # mecab-ipadic-neologdのインストール
 [https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md](https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md)を参考に以下のディレクトリにmecab-ipadic-neologdを各自インストールしてください。
 
-/usr/local/lib/mecab/dic/mecab-ipadic-neologd
+インストール先:/usr/local/lib/mecab/dic/mecab-ipadic-neologd
 
