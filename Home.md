@@ -2,7 +2,11 @@
 ## 前提
 macを使う場合はhomebrewをインストール済み
 
-# インストールするものとwikiへのリンク
+## 設定ファイルの作成
+- [database.ymlの作成](https://github.com/yaaaaashiki/Escapism/wiki/database.yml%E3%81%AE%E4%BD%9C%E6%88%90)
+- [elasticsearchの展開]()
+
+## インストールするものとwikiへのリンク
 (最初の2つは書かなくても分かるよねｗｗｗ)
   - mysql (>= 5.7)
   - java (>= 8)
