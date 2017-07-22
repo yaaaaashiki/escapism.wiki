@@ -4,7 +4,6 @@ macを使う場合はhomebrewをインストール済み
 
 ## 設定ファイルの作成
 - [database.ymlの作成](https://github.com/yaaaaashiki/Escapism/wiki/database.yml%E3%81%AE%E4%BD%9C%E6%88%90)
-- [elasticsearchの展開]()
 
 ## インストールするものとwikiへのリンク
 (最初の2つは書かなくても分かるよねｗｗｗ)
