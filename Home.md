@@ -1,6 +1,6 @@
 # 開発環境構築
 ## 前提
-macを使う場合はhomebrewをインストール済み
+macを使う場合はhomebrewをインストール済み  
 (みんなシェルにbashじゃなくてzsh使ってた(デプロイ先もzshらしい(T_T)))
 ## 設定ファイルの作成
 - [database.ymlの作成](https://github.com/yaaaaashiki/Escapism/wiki/database.yml%E3%81%AE%E4%BD%9C%E6%88%90)
