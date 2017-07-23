@@ -6,5 +6,5 @@ pdfminor3k
 # プログラムについて
 論文のパスを引数に入力すれば，要約を生成します．
 ```
-python3 create_abstractor.py ../../thesis_data/ignore/.../abstract/b_watari.pdf
+python3 abstract_creator.py ../../thesis_data/ignore/.../abstract/b_watari.pdf
 ```
