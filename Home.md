@@ -4,6 +4,7 @@ macを使う場合はhomebrewをインストール済み
 (みんなシェルにbashじゃなくてzsh使ってた(デプロイ先もzshらしい(T_T)))
 ## 設定ファイルの作成
 - [database.ymlの作成](https://github.com/yaaaaashiki/Escapism/wiki/database.yml%E3%81%AE%E4%BD%9C%E6%88%90)
+- [.envの作成](https://github.com/yaaaaashiki/Escapism/wiki/.env%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BD%9C%E6%88%90)
 
 ## インストールするものとwikiへのリンク
 (最初の2つは書かなくても分かるよねｗｗｗ)
