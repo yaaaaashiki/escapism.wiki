@@ -13,8 +13,10 @@
 [pyenvを使ってMacにPythonの環境を構築する](http://qiita.com/1000ch/items/93841f76ea52551b6a97)
 
 ## ubuntuの人
+https://github.com/pyenv/pyenv#installation を参考にpyenvをインストール
+
 ```
-sudo apt install python3 python3-pip
+sudo apt install python3 python3-pip virtualenv
 ```
 (頑張る人向け：virtualenvも使うと同じPythonのバージョンで違う設定の環境を作成できて便利)
 
