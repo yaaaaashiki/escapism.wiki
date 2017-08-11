@@ -34,7 +34,7 @@ which python3
 ### 頑張る人向け：virtualenvも使うと同じPythonのバージョンで違う設定の環境を作成できて便利
 ```
 sudo apt install python-virtualenv
-virtualenv -p python3 venv
+virtualenv -p python3 your/favorite/install/venv/directory
 ```
 以降ターミナルを起動するたびに使いたいpythonの環境を以下のコマンドで指定
 ```
