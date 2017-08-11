@@ -14,7 +14,7 @@
 
 ## ubuntuの人
 https://github.com/pyenv/pyenv#installation を参考にpyenvとpython3をインストール  
-以下のpyenv installコマンドの後にコマンドを忘れずに実行
+pyenv installコマンドの後に以下のコマンドを忘れずに実行
 ```
 pyenv rehash
 ```
@@ -31,10 +31,16 @@ pyenv local [バージョン]
 ```
 which python3
 ```
-```
-sudo apt install python3 python3-pip virtualenv
-```
 (頑張る人向け：virtualenvも使うと同じPythonのバージョンで違う設定の環境を作成できて便利)
+```
+sudo apt install python-virtualenv
+virtualenv -p python3 venv
+```
+以降ターミナルを起動するたびに使いたいpythonの環境を以下のコマンドで指定
+```
+source PATH/TO/venv/bin/activate
+```
+
 
 # pip3のインストール
 以下のページの下の方を参考にpip3をインストール  
