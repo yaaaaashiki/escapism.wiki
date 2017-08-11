@@ -24,7 +24,10 @@ pyenv global [バージョン]
 ```
 pyenv local [バージョン]
 ```
-
+以下のコマンドを実行して.pyenv以下を参照していればOK
+```
+which python3
+```
 ```
 sudo apt install python3 python3-pip virtualenv
 ```
