@@ -58,6 +58,6 @@ pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 PyPDF2 setuptool
 ```
 cd vendor
 git clone https://github.com/jaepil/pdfminer3k.git
-cd vendor/pdfminer3k
+cd pdfminer3k
 python3 build_cmap.py
 python3 setup.py install
