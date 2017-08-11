@@ -15,6 +15,16 @@
 ## ubuntuの人
 https://github.com/pyenv/pyenv#installation を参考にpyenvをインストール
 
+インストール後は以下のコマンドで有効化
+すべての場所で使用したいバージョンを指定するとき
+```
+pyenv global [バージョン]
+```
+コマンドを実行したディレクトリ以下で使用したいバージョンを指定するときは
+```
+pyenv local [バージョン]
+```
+
 ```
 sudo apt install python3 python3-pip virtualenv
 ```
