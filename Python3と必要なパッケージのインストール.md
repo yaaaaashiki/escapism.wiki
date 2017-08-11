@@ -15,7 +15,7 @@
 ## ubuntuの人
 https://github.com/pyenv/pyenv#installation を参考にpyenvをインストール
 
-インストール後は以下のコマンドで有効化　　
+インストール後は以下のコマンドで有効化  
 すべての場所で使用したいバージョンを指定するとき
 ```
 pyenv global [バージョン]
