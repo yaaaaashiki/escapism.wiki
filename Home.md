@@ -13,6 +13,7 @@
   - [Elasticsearchの初期設定と使用法](https://github.com/yaaaaashiki/Escapism/wiki/Elasticsearch%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A%E3%81%A8%E4%BD%BF%E7%94%A8%E6%B3%95)
   - [MeCabのインストール](https://github.com/yaaaaashiki/Escapism/wiki/MeCab%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
   - [Python3と必要なパッケージのインストール](https://github.com/yaaaaashiki/Escapism/wiki/Python3%E3%81%A8%E5%BF%85%E8%A6%81%E3%81%AA%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+  - [必要なgemのインストール](https://github.com/yaaaaashiki/Escapism/wiki/%E5%BF%85%E8%A6%81%E3%81%AAgem%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
 
 ## 設定ファイルの作成
 - [database.ymlの作成](https://github.com/yaaaaashiki/Escapism/wiki/database.yml%E3%81%AE%E4%BD%9C%E6%88%90)
