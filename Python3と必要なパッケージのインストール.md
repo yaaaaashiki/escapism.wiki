@@ -14,7 +14,10 @@
 
 ## ubuntuの人
 https://github.com/pyenv/pyenv#installation を参考にpyenvとpython3をインストール
-
+以下のpyenv installコマンドの後にコマンドを忘れずに実行
+```
+pyenv rehash
+```
 インストール後は以下のコマンドで有効化  
 すべての場所で使用したいバージョンを指定するとき
 ```
