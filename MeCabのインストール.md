@@ -6,7 +6,7 @@ export MECAB_PATH="/usr/lib/libmecab.so.2"
 # mecab-ipadic-neologdのインストール
 (この手順で同時にMeCabもインストールされます)
 
-**インストール前にメインメモリの空き容量が1.5GB以上(出来れば2.0GB)あることを確認**  
+**インストール前にメインメモリの空き容量が1.5GB以上(出来れば2.0GB)あることを確認してください．**  
 (1.5GB以上無いと```terminate called after throwing an instance of 'std::bad_alloc'```と出力されてインストールに失敗します．)
 
 [https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md](https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md)を参考にmecab-ipadic-neologdを各自インストールしてください。  
