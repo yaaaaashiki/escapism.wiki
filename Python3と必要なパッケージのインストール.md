@@ -13,7 +13,7 @@
 [pyenvを使ってMacにPythonの環境を構築する](http://qiita.com/1000ch/items/93841f76ea52551b6a97)
 
 ## ubuntuの人
-https://github.com/pyenv/pyenv#installation を参考にpyenvをインストール
+https://github.com/pyenv/pyenv#installation を参考にpyenvとpython3をインストール
 
 インストール後は以下のコマンドで有効化  
 すべての場所で使用したいバージョンを指定するとき
