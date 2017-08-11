@@ -4,7 +4,8 @@ export MECAB_PATH="/usr/lib/libmecab.so.2"
 ```
 
 # mecab-ipadic-neologdのインストール
-[https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md](https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md)を参考にmecab-ipadic-neologdを各自インストールしてください。
+[https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md](https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md)を参考にmecab-ipadic-neologdを各自インストールしてください。  
+(この手順で同時にMeCabがインストールされます)
 
 # 正常にインストールできたかどうかの確認
 ターミナルで以下を打つ
