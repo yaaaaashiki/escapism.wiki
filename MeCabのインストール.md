@@ -1,8 +1,3 @@
-~/.bashrcに以下を追加
-```
-export MECAB_PATH="/usr/lib/libmecab.so.2"
-```
-
 # mecab-ipadic-neologdのインストール
 (この手順で同時にMeCabもインストールされます)
 
