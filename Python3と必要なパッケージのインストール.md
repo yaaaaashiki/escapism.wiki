@@ -42,7 +42,7 @@ source PATH/TO/venv/bin/activate
 ```
 
 
-# pip3のインストール
+# pip3のインストール(macの人のみ)
 以下のページの下の方を参考にpip3をインストール  
 [Mac環境へのPython3系インストール](http://qiita.com/spyc/items/73d1295f8b3dde3b49ca)
 
