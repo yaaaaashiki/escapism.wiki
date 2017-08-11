@@ -57,7 +57,7 @@ pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 PyPDF2 setuptool
 (CJK対応のため、必ずpipではなく以下のコマンドで実行してください)
 ```
 cd vendor
-git clone https://github.com/jaepil/pdfminer3k.git pdfminer3k-master
-cd vendor/pdfminer3k-master
+git clone https://github.com/jaepil/pdfminer3k.git
+cd vendor/pdfminer3k
 python3 build_cmap.py
 python3 setup.py install
