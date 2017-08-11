@@ -13,7 +13,7 @@
 [pyenvを使ってMacにPythonの環境を構築する](http://qiita.com/1000ch/items/93841f76ea52551b6a97)
 
 ## ubuntuの人
-https://github.com/pyenv/pyenv#installation を参考にpyenvとpython3をインストール  
+https://github.com/pyenv/pyenv#installation を参考にpyenvとpython3をインストール(この手順でpip3も入る)  
 pyenv installコマンドの後に以下のコマンドを忘れずに実行
 ```
 pyenv rehash
