@@ -21,7 +21,6 @@
 
 ## その他の操作
 - [データベースの生成](https://github.com/yaaaaashiki/Escapism/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E7%94%9F%E6%88%90)
-(README.mdに記述されているgemのインストールとデータベースの作成を先に行ってください)
 - [研究室検索セットアップとターミナルからの実行方法](https://github.com/yaaaaashiki/Escapism/wiki/%E7%A0%94%E7%A9%B6%E5%AE%A4%E6%A4%9C%E7%B4%A2%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97%E3%81%A8%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%81%8B%E3%82%89%E3%81%AE%E5%AE%9F%E8%A1%8C%E6%96%B9%E6%B3%95)
 
 # tips
