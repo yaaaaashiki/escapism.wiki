@@ -5,21 +5,17 @@
 - Python3のインストール
 - pip3のインストール
 - 必要なパッケージのインストール
-    - NumPy
-    - SciPy
-    - scikit-learn
-    - Pandas
-    - nltk
-    - MeCab-python3
-    - PyPDF2
-    - setuptools
-- pdfminer3kのインストール
-
+- pdfminer3kの手動インストール
 
 # Python3のインストール
+## macの人
 以下のページを参考にpython3をインストール  
 [pyenvを使ってMacにPythonの環境を構築する](http://qiita.com/1000ch/items/93841f76ea52551b6a97)
 
+## ubuntuの人
+```
+sudo apt install python3 python3-pip
+```
 (頑張る人向け：virtualenvも使うと同じPythonのバージョンで違う設定の環境を作成できて便利)
 
 # pip3のインストール
