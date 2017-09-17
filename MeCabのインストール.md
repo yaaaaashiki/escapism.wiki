@@ -1,7 +1,10 @@
 # mecab-ipadic-neologdのインストール
 (この手順で同時にMeCabもインストールされます)
 
+## インストール前の注意！！
 **インストール前にメインメモリの空き容量が2.0GB以上あることを確認してください．**  
-(2.0GB以上無いと```terminate called after throwing an instance of 'std::bad_alloc'```と出力されてインストールに失敗します．仮想マシン(vagrant経由でubuntu16.04 64bit)では，メインメモリを3072MBにしたらインストールできました．)
+2.0GB以上無いと```terminate called after throwing an instance of 'std::bad_alloc'```と出力されてインストールに失敗します．  
+仮想マシン(vagrant経由でubuntu16.04 64bit)では，仮想マシンに割り当てるメインメモリを3072MBにしたらインストールできました．  
+PCのメモリがどうしても足らないときは以下のリンクに書いてある
 
 [https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md](https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md)を参考にmecab-ipadic-neologdを各自インストールしてください．(Ubuntuの場合，必要なライブラリのインストールにaptitudeを使うように書かれていますが，aptでインストールできます．)
