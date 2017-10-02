@@ -27,4 +27,4 @@
 - [abstract_creator.pyをターミナルから実行](https://github.com/yaaaaashiki/Escapism/wiki/abstract_creator.py%E3%82%92%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%81%8B%E3%82%89%E5%AE%9F%E8%A1%8C)
 
 # Release 
-- [database.yml の作成](https://github.com/yaaaaashiki/Escapism/wiki/database.yml-%E3%81%AE%E4%BD%9C%E6%88%90-(Production))
+- [database.yml の作成 (Production)](https://github.com/yaaaaashiki/Escapism/wiki/database.yml-%E3%81%AE%E4%BD%9C%E6%88%90-(Production))
