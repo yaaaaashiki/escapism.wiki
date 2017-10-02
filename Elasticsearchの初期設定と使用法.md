@@ -3,7 +3,7 @@ jdkがインストール済み
 
 # 初期設定
 以下のコマンドでElasticsearchの配置と必要なプラグインのインストール
-(１回のみ実行)
+(１回のみ実行,sudo権限が必要)
 ```bash
 ./bin/putOnElasticsearch.sh
 ```
