@@ -1,5 +1,5 @@
 
 ```
-sudo apt install qt-sdk
+sudo apt install qt-sdk # ubuntuのみ
 bundle install --path vendor/bundle
 ```
