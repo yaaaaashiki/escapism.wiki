@@ -1,7 +1,8 @@
 
 ```
 # ubuntuのみ
-sudo apt install qt-sdk
+sudo apt-get update
+sudo apt-get install qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x
 
 # CentOS7のみ
 sudo yum install -y epel-release
