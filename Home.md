@@ -2,7 +2,6 @@
 ## 前提
 - メインメモリ2G以上(mecab-ipadic-neologdのインストールに必要)
 - ruby2.3.0インストール済み
-- Ruby on Rails5インストール済み
 - macを使う場合はhomebrewをインストール済み  
 (みんなシェルにbashじゃなくてzsh使ってた...)
 
