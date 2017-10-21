@@ -1,4 +1,4 @@
-以下のコマンドを実行
+以下のコマンドを実行(ubuntu16.04のみ)
 ```
 sudo apt install libmysqlclient-dev
 ```
