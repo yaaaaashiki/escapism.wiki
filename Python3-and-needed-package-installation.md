@@ -23,7 +23,6 @@ If you set version you want to use in all directory
 ```
 pyenv global [version]
 ```
-コマンドを実行したディレクトリ以下で使用したいバージョンを指定するときは
 If you set version you want to use in a directory of executation command 
 ```
 pyenv local [version]
