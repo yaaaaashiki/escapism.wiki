@@ -8,7 +8,6 @@
 - In case of virtual machine(via vagrant, CentOS 64bit), main memory assigned virtual machine is 2048GB so we can install.
 - If you cannot do that, visit following link 「in case of empty memory shortage」 and then try the way
 
-## インストール方法
 ## How to install 
 Reference [https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md](https://github.com/neologd/mecab-ipadic-neologd/blob/master/README.ja.md) and then install mecab-ipadic-neologd 
 (In case of Ubuntu， you can see that we use aptitude when installing needed library, but we also use apt)  
