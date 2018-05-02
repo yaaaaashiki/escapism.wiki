@@ -7,7 +7,6 @@
    - pass the URL?
 
 # Learning
-- 論文の自動振り分け
 - auto distribution of theses
 - recommendation from past the history
 
@@ -20,16 +19,14 @@
 - show close research
 - recommend theses (or user) referred the same reference from reference of search the thesis
 
-- 検索した論文の参考文献から同じ参考文献を引用した論文（または人）をすすめるとか？
-
-# ログイン
+# Login
 - OAuth?
 
-# アドミン
-- ユーザ管理
+# Admin
+- User administration
 
-# 最低限必要なもの
-- dbの作成
-- ログイン
-- 検索
-- 見た目!!!\(…)/
+# MVP
+- database creation
+- login
+- search
+- design!!!\(…)/
