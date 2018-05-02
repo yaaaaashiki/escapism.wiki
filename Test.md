@@ -1,10 +1,11 @@
 # 実行するコマンド
-## テスト用のデータベース作成
+# Executation command
+## Database creation for test environment
 ```
 rails db:migrate:reset RAILS_ENV=test
 ```
 
-## テストの実行
+## Test executation
 ```bash
 bundle exec rails spec 
 ```
