@@ -1,4 +1,4 @@
-以下のコマンドをターミナルで打つ
+Execute the following command
 ```
 bundle exec rails db:create
 bundle exec rails db:migrate:reset
