@@ -1,4 +1,3 @@
-# 実行するコマンド
 # Executation command
 ## Database creation for test environment
 ```
