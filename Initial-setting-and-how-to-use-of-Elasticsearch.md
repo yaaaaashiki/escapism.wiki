@@ -1,4 +1,4 @@
-# Precondition
+# Requirement
 Installed jdk 
 
 # Initial setting

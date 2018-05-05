@@ -5,7 +5,6 @@ You have to Use python3
 - Python3 installation
 - pip3 installation
 - needed package installation
-- pdfminer3k manual installation
 
 # Python3 installation
 ## Mac OS
@@ -50,15 +49,5 @@ Install pip3 by referencing the bottome of following page
 # Needed packeage installation
 Execute the following command
 ```
-pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 PyPDF2 setuptools
+pip3 install numpy scipy scikit-learn pandas nltk mecab-python3
 ```
-
-# pdfminer3k installation
-Execute the following command
-(To support CJK, you have to use the following command not pip)
-```
-cd vendor
-git clone https://github.com/jaepil/pdfminer3k.git
-cd pdfminer3k
-python3 build_cmap.py
-python3 setup.py install
