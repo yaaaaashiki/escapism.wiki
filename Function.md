@@ -14,7 +14,7 @@
 # Comment form
 - comment of past user about a thesis
 
-- [WIP]show graphically 
+- [WIP]show graphically
 - [WIP]separate consepts for basic research and applied research
 - [WIP]show the connecting of theses
 - [WIP]show close research
