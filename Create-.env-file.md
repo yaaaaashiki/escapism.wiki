@@ -19,22 +19,22 @@ PASSWORD='mail password'
 ```
 
 ## Detail
-- RAILS_DATABASE_USER  
+- RAILS_DATABASE_USER
   user name of database.
 
-- RAILS_DATABASE_PASSWORD  
+- RAILS_DATABASE_PASSWORD
   password of database.
 
-- ADRESS (optional)  
-  smtp server name. 
+- ADRESS (optional)
+  smtp server name.
 
-- DOMAIN (optional)  
+- DOMAIN (optional)
   smtp server domain.
 
-- USER_NAME (optional)  
+- USER_NAME (optional)
   email address to send email.
 
-- PASSWORD (optional)  
+- PASSWORD (optional)
   email password.
 
 ## example with gamil
