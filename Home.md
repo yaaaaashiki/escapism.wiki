@@ -5,11 +5,10 @@
 - Installed homebrew if you use mac OS 
 
 ## Create setting files
-- [MySQL setting](https://github.com/yaaaaashiki/Escapism/wiki/Mysql-setting)
 - [Create .env](https://github.com/yaaaaashiki/Escapism/wiki/Create-.env-file)
 
 ## Software list and link to installation wiki
-  - mysql (>= 5.7)
+  - mysql (>= 5.7) ([my.cnf setting](https://github.com/yaaaaashiki/Escapism/wiki/Mysql-setting))
   - Java Development Kit (= 8)
   - [Initial Setting And How To Use Of Elasticsearch](https://github.com/yaaaaashiki/Escapism/wiki/Initial-setting-and-how-to-use-of-Elasticsearch)
   - [Install MeCab](https://github.com/yaaaaashiki/Escapism/wiki/MeCab-installation)
