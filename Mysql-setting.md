@@ -1,4 +1,6 @@
 append the follows snipet to my.cnf.
+
+And restart mysql.
 ```
 # ↓add to [mysqld] section
 character-set-server=utf8mb4
