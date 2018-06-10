@@ -26,7 +26,7 @@ vagrant ssh # this command connect to guest
 cd Escapism
 rails s -b 0.0.0.0 # this command start rails app
 # connect http://localhost:3000 with web browser.
-# To edit files, connect \\192.168.33.10 from host's exproler, and login as vagrant (password is any you want)
+# To edit files, connect \\192.168.33.10 from host's file exproler, and login as vagrant (password is any you want)
 
 # When you stop develop
 exit # this command disconnect from guest
