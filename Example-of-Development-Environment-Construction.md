@@ -7,7 +7,7 @@
 # Reuirement (Host machine)
 - Virtual box
 - Vagrant
-- git bash (Recommended, not must if you want)
+- git bash (Recommended, not must)
 # procedure
 ```bash
 # Once
