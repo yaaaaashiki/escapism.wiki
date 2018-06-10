@@ -2,7 +2,7 @@
 - Create virtual machine (guest) for Escapism development on your PC (host).
 - Share guest's file with host on samba.
 
-(Follow provision.sh is useful. because the file is include how to install for all required softwares)
+(Follow provision.sh is useful. because the file is include how to install for all required softwares in ubuntu16.04)
 
 # Reuirement (Host machine)
 - Virtual box
