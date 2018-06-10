@@ -2,11 +2,10 @@
 - Create virtual machine (guest) for Escapism development on your PC (host).
 - Share guest's file with host on samba.
 
-# Reuirement
-## Host machine
+# Reuirement (Host machine)
 - Virtual box
 - Vagrant
-
+- git bash (Recommended, not must if you want)
 # procedure
 ```bash
 # Once
