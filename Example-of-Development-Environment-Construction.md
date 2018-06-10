@@ -16,6 +16,7 @@ vagrant up
 
 # When you start develop
 cd YOUR_WORK_DIRECTORY
+vagrant up
 vagrant ssh # this command connect to guest
 cd Escapism
 rails s -b 0.0.0.0 # this command start rails app
