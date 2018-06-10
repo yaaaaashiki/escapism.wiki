@@ -12,7 +12,7 @@
 # Once
 mkdir YOUR_WORK_DIRECTORY
 cd YOUR_WORK_DIRECTORY
-# put here follow Vagrantfile, provision.sh and thesis_data.tar.gz
+# put here follow Vagrantfile, rewrited provision.sh, and thesis_data.tar.gz
 vagrant up
 
 # When you start develop
@@ -21,6 +21,7 @@ vagrant ssh # this command connect to guest
 cd Escapism
 rails s -b 0.0.0.0 # this command start rails app
 # connect http://localhost:3000 with web browser.
+# To edit files, connect \\192.168.33.10 from host's exproler, and login vagrant (password is any you want)
 
 # When you stop develop
 exit # this command disconnect from guest
