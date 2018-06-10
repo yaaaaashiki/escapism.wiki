@@ -2,6 +2,8 @@
 - Create virtual machine (guest) for Escapism development on your PC (host).
 - Share guest's file with host on samba.
 
+(If you do not use virtual machene, follow provision.sh is useful. because the file is include how to install for all requirement software)
+
 # Reuirement (Host machine)
 - Virtual box
 - Vagrant
