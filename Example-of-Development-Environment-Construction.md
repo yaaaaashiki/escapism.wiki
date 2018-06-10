@@ -8,7 +8,9 @@
 - Virtual box
 - Vagrant
 - git bash (Recommended, not must)
+
 # procedure
+In git bash (or other terminal emulator).
 ```bash
 # Once
 mkdir YOUR_WORK_DIRECTORY
