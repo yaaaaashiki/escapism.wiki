@@ -1,0 +1,177 @@
+# Environment
+- Virtual Box
+- Vagrant
+
+# Commands
+```bash
+#!/bin/bash
+
+# constants
+MYSQL_ROOT_PASSWORD=Mysql@14;
+
+MYSQL_USER_NAME=escapism_admin;
+MYSQL_USER_PASSWORD=Escapism@2018;
+
+ESCAPISM_MAIL_ADDRESS=username@example.com; # Must change valid gmail address.
+ESCAPISM_MAIL_PASSWORD=app_password; # App password of gmail.(Ref:https://support.google.com/mail/answer/185833)
+
+NEOLOGD_DIRECTORY=/opt/mecab-ipadic-neologd;
+
+ESCAPISM_REPOSITORY=https://github.com/yaaaaashiki/Escapism.git;
+
+WORKSPACE=$HOME/Escapism; # If you change this value, must change samba congig below.
+
+PYTHON_VERSION=3.5.2;
+RUBY_VERSION=2.3.0;
+NODE_VERSION=8.11.1;
+
+# update, and install vim and git
+sudo apt -y update &&
+sudo apt -y upgrade &&
+sudo apt -y install vim git &&
+
+# mecab ipadic neologd
+sudo apt -y install mecab libmecab-dev mecab-ipadic-utf8 git make curl xz-utils file &&
+sudo git clone --depth 1 https://github.com/neologd/mecab-ipadic-neologd.git $NEOLOGD_DIRECTORY &&
+echo 'yes' | sudo $NEOLOGD_DIRECTORY/bin/install-mecab-ipadic-neologd -n &&
+
+# MySQL
+echo "mysql-server mysql-server/root_password password $MYSQL_ROOT_PASSWORD" | sudo debconf-set-selections &&
+echo "mysql-server mysql-server/root_password_again password $MYSQL_ROOT_PASSWORD" | sudo debconf-set-selections &&
+sudo apt -y install mysql-server &&
+sudo systemctl enable mysql.service &&
+sudo systemctl start mysql.service &&
+sudo cp /etc/mysql/my.cnf /etc/mysql/my.cnf.org &&
+sudo sh -c "echo '[mysqld]
+character-set-server=utf8mb4
+default_password_lifetime=0
+
+[client]
+default-character-set=utf8mb4
+' >> /etc/mysql/my.cnf" &&
+sudo systemctl restart mysql.service &&
+mysql --user=root --password=$MYSQL_ROOT_PASSWORD -e "
+set password for root@localhost=password('$MYSQL_ROOT_PASSWORD');
+DELETE FROM mysql.user WHERE User='';
+DELETE FROM mysql.user WHERE User='root' AND Host NOT IN ('localhost', '127.0.0.1', '::1');
+DROP DATABASE IF EXISTS test;
+DELETE FROM mysql.db WHERE Db='test' OR Db='test\\_%';
+FLUSH PRIVILEGES;
+CREATE USER '$MYSQL_USER_NAME'@'localhost' IDENTIFIED BY '$MYSQL_USER_PASSWORD';
+GRANT ALL ON escapism_production.* TO '$MYSQL_USER_NAME'@'localhost';
+GRANT ALL ON escapism_development.* TO '$MYSQL_USER_NAME'@'localhost';
+GRANT ALL ON escapism_test.* TO '$MYSQL_USER_NAME'@'localhost';
+" &&
+
+# anyenv
+git clone https://github.com/riywo/anyenv ~/.anyenv &&
+echo 'export PATH="$HOME/.anyenv/bin:$PATH"' >> ~/.bash_profile &&
+echo 'eval "$(anyenv init -)"' >> ~/.bash_profile &&
+source ~/.bash_profile &&
+
+# workspace
+git clone $ESCAPISM_REPOSITORY $WORKSPACE &&
+
+# .env file
+echo "ADRESS='smtp.gmail.com'
+DOMAIN='smtp.gmail.com'
+USER_NAME='$ESCAPISM_MAIL_ADDRESS'
+PASSWORD='$ESCAPISM_MAIL_PASSWORD'
+
+RAILS_DATABASE_USER='$MYSQL_USER_NAME'
+RAILS_DATABASE_PASSWORD='$MYSQL_USER_PASSWORD'
+" > $WORKSPACE/.env &&
+
+# elasticsearch
+sudo apt -y install openjdk-8-jdk &&
+tar -xvf $WORKSPACE/vendor/elasticsearch-2.4.3.tar.gz -C $WORKSPACE/vendor &&
+sh $WORKSPACE/vendor/elasticsearch-2.4.3/bin/plugin install analysis-kuromoji &&
+sudo sh -c "echo '[Unit]
+Description = elasticsearch daemon
+
+[Service]
+ExecStart = $WORKSPACE/vendor/elasticsearch-2.4.3/bin/elasticsearch
+Restart = always
+Type = simple
+User = vagrant
+
+[Install]
+WantedBy = multi-user.target
+' > /etc/systemd/system/elasticsearch.service" &&
+sudo systemctl enable elasticsearch &&
+sudo systemctl start elasticsearch &&
+
+# python
+cd $WORKSPACE &&
+anyenv install pyenv &&
+source ~/.bash_profile &&
+sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev libncursesw5-dev xz-utils tk-dev &&
+pyenv install $PYTHON_VERSION &&
+pyenv local $PYTHON_VERSION &&
+pip3 install --upgrade pip &&
+pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 gensim &&
+
+# node
+anyenv install ndenv &&
+source ~/.bash_profile &&
+ndenv install $NODE_VERSION &&
+ndenv local $NODE_VERSION &&
+npm install &&
+
+# ruby
+anyenv install rbenv &&
+source ~/.bash_profile &&
+sudo apt -y install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm3 libgdbm-dev &&
+rbenv install $RUBY_VERSION &&
+rbenv local $RUBY_VERSION &&
+gem install bundler &&
+
+# gems
+sudo apt -y install libmysqlclient-dev qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x &&
+bundle install --path $WORKSPACE/vendor/bundle &&
+
+# thesis_data
+tar -zxvf /vagrant/thesis_data.tar.gz -C $WORKSPACE &&
+
+# create classifier
+bundle exec rails runner 'CSVCreator.create' &&
+cd $WORKSPACE/lib/select_lab &&
+python3 createClassifier.py &&
+cd $WORKSPACE &&
+
+# database seed
+bundle exec rails db:create &&
+bundle exec rails db:migrate:reset &&
+bundle exec rails db:seed_fu &&
+
+# samba
+sudo apt -y install samba &&
+sudo cp /etc/samba/smb.conf /etc/samba/smb.conf.org &&
+sudo sh -c "echo '[global]
+        workgroup = Escapism
+        server string = Escapism Development Server
+        interfaces = 192.168.33.10/24
+        bind interfaces only = yes
+        security = user
+
+        passdb backend = tdbsam
+
+        map to guest = Bad User
+        guest account = vagrant
+
+[Escapism]
+        comment = Escapism Development Workspace
+        path = /home/vagrant/Escapism
+        writable = yes
+        guest ok = yes
+' > /etc/samba/smb.conf" &&
+sudo systemctl enable smbd &&
+sudo systemctl enable nmbd &&
+sudo systemctl start smbd &&
+sudo systemctl start nmbd &&
+
+# rails alias
+RAILS_COMMAND_ALIAS='alias rails="bundle exec rails"' &&
+echo "$RAILS_COMMAND_ALIAS" >> ~/.bash_profile &&
+source ~/.bash_profile
+```
