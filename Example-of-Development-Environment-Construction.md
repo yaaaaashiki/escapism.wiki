@@ -17,7 +17,7 @@ mkdir YOUR_WORK_DIRECTORY
 cd YOUR_WORK_DIRECTORY
 # put here follow Vagrantfile, rewrited provision.sh, and thesis_data.tar.gz
 vagrant plugin install vagrant-vbguest
-vagrant up # Caution: this command spend too long time.
+vagrant up # Caution: this command spend too many long time in first time.
 
 # When you start develop
 cd YOUR_WORK_DIRECTORY
