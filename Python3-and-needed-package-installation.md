@@ -49,5 +49,6 @@ Install pip3 by referencing the bottome of following page
 # Needed packeage installation
 Execute the following command
 ```
-pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 gensim
+cd go/to/workspace
+pip3 install -r requirements.txt
 ```
