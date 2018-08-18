@@ -119,8 +119,8 @@ MYSQL_ROOT_PASSWORD=Mysql@14;
 MYSQL_USER_NAME=escapism_admin;
 MYSQL_USER_PASSWORD=Escapism@2018;
 
-ESCAPISM_MAIL_ADDRESS=username@example.com; # Must change valid gmail address.
-ESCAPISM_MAIL_PASSWORD=app_password; # App password of gmail.(Ref:https://support.google.com/mail/answer/185833)
+ESCAPISM_MAIL_ADDRESS=username@gmail.com; # Must change valid gmail address.
+ESCAPISM_MAIL_PASSWORD=apppassword; # App password of gmail.(Ref:https://support.google.com/mail/answer/185833)
 
 NEOLOGD_DIRECTORY=/opt/mecab-ipadic-neologd;
 
@@ -178,6 +178,8 @@ source ~/.bash_profile &&
 
 # workspace
 git clone $ESCAPISM_REPOSITORY $WORKSPACE &&
+cd $WORKSPACE &&
+git config core.filemode false &&
 
 # .env file
 echo "ADRESS='smtp.gmail.com'
@@ -216,7 +218,7 @@ sudo apt install -y make build-essential libssl-dev zlib1g-dev libbz2-dev librea
 pyenv install $PYTHON_VERSION &&
 pyenv local $PYTHON_VERSION &&
 pip3 install --upgrade pip &&
-pip3 install numpy scipy scikit-learn pandas nltk mecab-python3 gensim &&
+pip3 install -r requirements.txt &&
 
 # node
 anyenv install ndenv &&
@@ -277,8 +279,14 @@ sudo systemctl enable nmbd &&
 sudo systemctl start smbd &&
 sudo systemctl start nmbd &&
 
-# rails alias
+# bashrc
+echo 'export PS1='\''\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w$(__git_ps1 " (%s)")\[\033[00m\]\n\$ '\' >> ~/.bashrc &&
+source ~/.bashrc &&
+
+# bach_profile
 RAILS_COMMAND_ALIAS='alias rails="bundle exec rails"' &&
 echo "$RAILS_COMMAND_ALIAS" >> ~/.bash_profile &&
+echo 'alias ls='\''ls -FG'\' >> ~/.bash_profile &&
+echo 'alias ll='\''ls -alFG'\' >> ~/.bash_profile &&
 source ~/.bash_profile
 ```
