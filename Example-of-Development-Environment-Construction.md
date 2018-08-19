@@ -120,7 +120,7 @@ MYSQL_USER_NAME=escapism_admin;
 MYSQL_USER_PASSWORD=Escapism@2018;
 
 ESCAPISM_MAIL_ADDRESS=username@gmail.com; # Must change valid gmail address.
-ESCAPISM_MAIL_PASSWORD=apppassword; # App password of gmail.(Ref:https://support.google.com/mail/answer/185833)
+ESCAPISM_MAIL_PASSWORD=app_password; # App password of gmail.(Ref:https://support.google.com/mail/answer/185833)
 
 NEOLOGD_DIRECTORY=/opt/mecab-ipadic-neologd;
 
@@ -279,14 +279,11 @@ sudo systemctl enable nmbd &&
 sudo systemctl start smbd &&
 sudo systemctl start nmbd &&
 
-# bashrc
-echo 'export PS1='\''\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w$(__git_ps1 " (%s)")\[\033[00m\]\n\$ '\' >> ~/.bashrc &&
-source ~/.bashrc &&
-
 # bach_profile
+echo 'PS1='\''\[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w$(__git_ps1 " (%s)")\[\033[00m\]\n\$ '\' >> ~/.bash_profile &&
 RAILS_COMMAND_ALIAS='alias rails="bundle exec rails"' &&
 echo "$RAILS_COMMAND_ALIAS" >> ~/.bash_profile &&
-echo 'alias ls='\''ls -FG'\' >> ~/.bash_profile &&
-echo 'alias ll='\''ls -alFG'\' >> ~/.bash_profile &&
+echo 'alias ls='\''ls -F --color'\' >> ~/.bash_profile &&
+echo 'alias ll='\''ls -alF --color'\' >> ~/.bash_profile &&
 source ~/.bash_profile
 ```
