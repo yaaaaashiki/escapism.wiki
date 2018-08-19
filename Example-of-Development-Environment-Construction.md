@@ -273,6 +273,8 @@ sudo sh -c "echo '[global]
         path = /home/vagrant/Escapism
         writable = yes
         guest ok = yes
+        create mask = 0777
+        directory mask = 0777
 ' > /etc/samba/smb.conf" &&
 sudo systemctl enable smbd &&
 sudo systemctl enable nmbd &&
